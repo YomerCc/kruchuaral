@@ -690,14 +690,47 @@ footer ul a:hover{color:var(--orange);}
       </div>
       <div class="why-visual reveal">
         <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
-          <rect width="400" height="500" fill="none"/>
-          <circle cx="200" cy="160" r="90" fill="#F2A81D"/>
-          <circle cx="200" cy="160" r="90" fill="none" stroke="#FBF6EC" stroke-width="4" stroke-dasharray="4 10"/>
-          <path d="M120 320c0-40 36-70 80-70s80 30 80 70v90a20 20 0 0 1-20 20H140a20 20 0 0 1-20-20z" fill="#FBF6EC" opacity="0.9"/>
-          <path d="M150 300c10-20 30-30 50-30s40 10 50 30" stroke="#5E9A3C" stroke-width="4" fill="none" stroke-linecap="round"/>
-          <circle cx="170" cy="160" r="10" fill="#FBF6EC"/>
-          <circle cx="230" cy="160" r="10" fill="#FBF6EC"/>
-          <path d="M175 190q25 20 50 0" stroke="#FBF6EC" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <!-- bowl -->
+          <path d="M90 330c0-14 100-24 110-24s110 10 110 24l-14 90c-2 14-16 24-30 24H134c-14 0-28-10-30-24z" fill="#FBF6EC" opacity="0.92"/>
+          <ellipse cx="200" cy="330" rx="110" ry="20" fill="#F3ECDB"/>
+          <!-- peach slice -->
+          <g transform="translate(140,190)">
+            <circle r="52" fill="#F2A81D"/>
+            <circle r="52" fill="none" stroke="#D9720A" stroke-width="4"/>
+            <circle r="16" fill="#D9720A" opacity="0.85"/>
+            <path d="M-40 -8c20 14 60 14 80 0" stroke="#FBEBD2" stroke-width="3" fill="none" opacity="0.6"/>
+          </g>
+          <!-- kiwi slice -->
+          <g transform="translate(250,170)">
+            <circle r="44" fill="#EFE9D2"/>
+            <circle r="38" fill="#7FA23C"/>
+            <circle r="14" fill="#EFE9D2"/>
+            <g fill="#2F5233">
+              <circle cx="0" cy="-26" r="2.6"/><circle cx="13" cy="-23" r="2.6"/><circle cx="23" cy="-13" r="2.6"/>
+              <circle cx="26" cy="0" r="2.6"/><circle cx="23" cy="13" r="2.6"/><circle cx="13" cy="23" r="2.6"/>
+              <circle cx="0" cy="26" r="2.6"/><circle cx="-13" cy="23" r="2.6"/><circle cx="-23" cy="13" r="2.6"/>
+              <circle cx="-26" cy="0" r="2.6"/><circle cx="-23" cy="-13" r="2.6"/><circle cx="-13" cy="-23" r="2.6"/>
+            </g>
+          </g>
+          <!-- pitahaya slice -->
+          <g transform="translate(195,270)">
+            <circle r="50" fill="#C6428E"/>
+            <circle r="50" fill="none" stroke="#8f2e66" stroke-width="4"/>
+            <circle r="30" fill="#F6E6EF"/>
+            <g fill="#2b1a22">
+              <circle cx="-8" cy="-10" r="2"/><circle cx="6" cy="-14" r="2"/><circle cx="14" cy="2" r="2"/>
+              <circle cx="2" cy="14" r="2"/><circle cx="-12" cy="8" r="2"/><circle cx="-4" cy="0" r="2"/>
+              <circle cx="10" cy="-4" r="2"/>
+            </g>
+          </g>
+          <!-- apple slice -->
+          <g transform="translate(275,255)">
+            <circle r="34" fill="#C0433B"/>
+            <circle r="34" fill="none" stroke="#7FA23C" stroke-width="4"/>
+            <circle r="12" fill="#FBEBD2"/>
+            <circle cx="-4" cy="-3" r="2.4" fill="#5b3a22"/>
+            <circle cx="5" cy="4" r="2.4" fill="#5b3a22"/>
+          </g>
         </svg>
       </div>
     </div>
@@ -709,14 +742,7 @@ footer ul a:hover{color:var(--orange);}
   <div class="wrap">
     <div class="producer-grid">
       <div class="producer-art reveal">
-        <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="200" cy="200" r="170" fill="#E4EFDC"/>
-          <path d="M120 260c0-70 36-120 80-120s80 50 80 120" stroke="#2F5233" stroke-width="8" fill="none" stroke-linecap="round"/>
-          <circle cx="200" cy="150" r="46" fill="#F2A81D"/>
-          <path d="M100 300h200v40a20 20 0 0 1-20 20H120a20 20 0 0 1-20-20z" fill="#5E9A3C"/>
-          <path d="M150 130c8-22 30-34 50-30" stroke="#2F5233" stroke-width="6" fill="none" stroke-linecap="round"/>
-          <path d="M250 130c-8-22-30-34-50-30" stroke="#2F5233" stroke-width="6" fill="none" stroke-linecap="round"/>
-        </svg>
+        <img src="assets/productor-agricultor.jpg" alt="Agricultor de Huaral cosechando fruta para KRUCHuaral" style="width:100%; height:100%; object-fit:cover; border-radius:32px;">
       </div>
       <div class="producer-copy reveal">
         <span class="eyebrow">De la chacra a tu mesa</span>
@@ -779,7 +805,17 @@ footer ul a:hover{color:var(--orange);}
     <div class="blog-grid">
       <div class="blog-card reveal" onclick="this.classList.toggle('expanded')">
         <div class="blog-media" style="background:var(--green-soft);">
-          <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="34" fill="#5E9A3C"/><path d="M50 16c8 0 16 8 16 20H34c0-12 8-20 16-20z" fill="#2F5233"/></svg>
+          <svg viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="36" fill="#EFE9D2"/>
+            <circle cx="50" cy="50" r="31" fill="#7FA23C"/>
+            <circle cx="50" cy="50" r="12" fill="#EFE9D2"/>
+            <g fill="#2F5233">
+              <circle cx="50" cy="24" r="2.4"/><circle cx="62" cy="27" r="2.4"/><circle cx="71" cy="36" r="2.4"/>
+              <circle cx="74" cy="50" r="2.4"/><circle cx="71" cy="64" r="2.4"/><circle cx="62" cy="73" r="2.4"/>
+              <circle cx="50" cy="76" r="2.4"/><circle cx="38" cy="73" r="2.4"/><circle cx="29" cy="64" r="2.4"/>
+              <circle cx="26" cy="50" r="2.4"/><circle cx="29" cy="36" r="2.4"/><circle cx="38" cy="27" r="2.4"/>
+            </g>
+          </svg>
         </div>
         <div class="blog-body">
           <span class="eyebrow">Nutrición</span>
@@ -793,7 +829,13 @@ footer ul a:hover{color:var(--orange);}
       </div>
       <div class="blog-card reveal" onclick="this.classList.toggle('expanded')">
         <div class="blog-media" style="background:var(--orange-soft);">
-          <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="30" fill="#F2A81D"/><path d="M50 20c6 4 10 12 6 18" stroke="#D9720A" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+          <svg viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="34" fill="#F2A81D"/>
+            <circle cx="50" cy="50" r="34" fill="none" stroke="#D9720A" stroke-width="3"/>
+            <circle cx="50" cy="50" r="11" fill="#D9720A" opacity="0.85"/>
+            <path d="M22 44c14 10 42 10 56 0" stroke="#FBEBD2" stroke-width="2.5" fill="none" opacity="0.6"/>
+            <path d="M24 58c14 9 38 9 52 0" stroke="#FBEBD2" stroke-width="2.5" fill="none" opacity="0.5"/>
+          </svg>
         </div>
         <div class="blog-body">
           <span class="eyebrow">Alimentación</span>
@@ -807,7 +849,16 @@ footer ul a:hover{color:var(--orange);}
       </div>
       <div class="blog-card reveal" onclick="this.classList.toggle('expanded')">
         <div class="blog-media" style="background:#FCE4F1;">
-          <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="30" fill="#C6428E"/><circle cx="42" cy="45" r="3" fill="#fff"/><circle cx="58" cy="48" r="3" fill="#fff"/><circle cx="50" cy="60" r="3" fill="#fff"/></svg>
+          <svg viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="35" fill="#C6428E"/>
+            <circle cx="50" cy="50" r="35" fill="none" stroke="#8f2e66" stroke-width="3"/>
+            <circle cx="50" cy="50" r="21" fill="#F6E6EF"/>
+            <g fill="#2b1a22">
+              <circle cx="42" cy="42" r="1.8"/><circle cx="55" cy="39" r="1.8"/><circle cx="61" cy="52" r="1.8"/>
+              <circle cx="52" cy="61" r="1.8"/><circle cx="39" cy="56" r="1.8"/><circle cx="47" cy="49" r="1.8"/>
+              <circle cx="58" cy="46" r="1.8"/><circle cx="45" cy="60" r="1.8"/>
+            </g>
+          </svg>
         </div>
         <div class="blog-body">
           <span class="eyebrow">Recetas</span>
